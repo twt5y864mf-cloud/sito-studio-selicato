@@ -415,6 +415,7 @@ const team=[
  ["Avv. Oronza Gioia","Avvocato civilista · Brindisi","Avvocato civilista, esperta di diritto familiare. Licenziata in diritto canonico presso la Pontificia Università Lateranense di Roma, presso la quale ha conseguito anche il Dottorato, svolge la propria attività davanti ai Tribunali civili ed ecclesiastici, offrendo patrocinio nei procedimenti di nullità matrimoniale. È consulente di Enti pubblici ed ecclesiastici. È iscritta all’Albo ordinario tenuto dall’Ordine degli Avvocati di Brindisi.","o.gioia"],
  ["Avv. Elissa Selicato","Avvocato civilista · Brindisi","Avvocato civilista, ha maturato una rilevante esperienza nel settore del recupero crediti e del risarcimento danni. È iscritta all’Albo ordinario tenuto dall’Ordine degli Avvocati di Brindisi e all’elenco dei difensori abilitati al gratuito patrocinio.","e.selicato"]];
 const news=[
+ ["Dic. 2026","Pubblicazione","Compenso del Presidente del Collegio consultivo tecnico: reddito assimilato","Su Appalti&amp;Contratti un commento del Prof. Avv. Gianluca Selicato, “Il compenso del Presidente del Collegio consultivo tecnico è reddito assimilato ai sensi dell’art. 50, comma 1, lett. b), TUIR”, dedicato alla risposta all’interpello n. 914–390 del 4 dicembre 2026 e alle sue conseguenze sul regime previdenziale.","https://www.appaltiecontratti.it/il-compenso-del-presidente-del-collegio-consultivo-tecnico-e-reddito-assimilato-ai-sensi-dellart-50-comma-1-lett-b-tuir/","appaltiecontratti.it"],
  ["Nov. 2026","Convegno","I trust commerciali ai fini delle imposte sui redditi","Al XI Congresso nazionale dell’Associazione “Il Trust in Italia”, ospitato a Bari, il Prof. Avv. Gianluca Selicato ha tenuto la relazione sui trust commerciali nella sessione di diritto tributario presieduta dal Prof. Franco Paparella.","https://eventi.il-trust-in-italia.it/it/corsi/titolo/34","il-trust-in-italia.it"],
  ["Ott. 2026","Convegno","A Bari il Congresso nazionale dei professori di diritto tributario","L’Università di Bari ha ospitato nuovamente il Congresso nazionale dell’AIPSDT, dedicato quest’anno alla legalità alla prova della frammentazione delle fonti, nelle Aule Aldo Moro e Magna Aldo Cossu. Il Prof. Avv. Gianluca Selicato ne ha curato l’organizzazione locale insieme al suo gruppo di ricerca.","",""],
  ["Ott. 2026","Incarichi","Confermato nel Consiglio direttivo dell’AIPSDT","Dopo l’assemblea svoltasi a Bari, il Prof. Avv. Gianluca Selicato è stato confermato nel Consiglio direttivo dell’Associazione italiana dei professori e degli studiosi di diritto tributario, presieduta dal Prof. Maurizio Logozzo.","",""],
@@ -500,7 +501,9 @@ const T=team.map(([n,r,p,m])=>lang==='en'&&teamEn[m]?[n,teamEn[m][0],teamEn[m][1
 document.getElementById('team').innerHTML=T.map(([n,r,p,m])=>`<article class="card person"><figure class="pf"><img src="img/${ph[m]}.jpg" alt="${n}" width="380" height="400" loading="lazy"></figure><h3>${n}</h3><div class="role">${r}</div><p>${p}</p><div class="mail"><a href="mailto:${m}@studiolegaleselicato.it">${m}@studiolegaleselicato.it</a></div></article>`).join('');
 rSlides();
 };
-const nItem=([d,tag,t,p,u,h,im])=>`<article class="item"><time>${d}</time><div>${im?`<img class="ri-home" src="img/rassegna/${im}.svg" alt="" loading="lazy" width="96" height="96">`:''}<span class="tag">${tag}</span><h3 style="margin-top:.4em">${t}</h3><p>${p}</p>${u?`<div class="src"><span class="it">Fonte:</span><span class="en" lang="en">Source:</span> <a href="${u}" target="_blank" rel="noopener">${h}</a></div>`:''}</div></article>`;
+const gal=window.sltGal=[];
+const gLink=(g,t)=>g&&g.length?`<button type="button" class="glink" data-g="${gal.push({t,f:g})-1}"><span class="it">Immagini</span><span class="en" lang="en">Images</span> <span class="n">(${g.length})</span></button>`:'';
+const nItem=([d,tag,t,p,u,h,im,g])=>`<article class="item"><time>${d}</time><div>${im?`<img class="ri-home" src="img/rassegna/${im}.svg" alt="" loading="lazy" width="96" height="96">`:''}<span class="tag">${tag}</span><h3 style="margin-top:.4em">${t}</h3><p>${p}</p>${u?`<div class="src"><span class="it">Fonte:</span><span class="en" lang="en">Source:</span> <a href="${u}" target="_blank" rel="noopener">${h}</a></div>`:''}${gLink(g,t)}</div></article>`;
 /*RASSEGNA-START*/
 const rassegna=[
  [
@@ -614,6 +617,39 @@ window.addEventListener('hashchange',show);show();
 
 document.getElementById('form').addEventListener('submit',e=>{e.preventDefault();const n=document.getElementById('f-n').value.trim(),m=document.getElementById('f-e').value.trim(),t=document.getElementById('f-m').value.trim();const s=(lang==='en'?'Request from the website – ':'Richiesta dal sito – ')+n;const b=t+'\n\n'+n+'\n'+m;location.href='mailto:info.ba@studiolegaleselicato.it?subject='+encodeURIComponent(s)+'&body='+encodeURIComponent(b)});
 }
+</script>
+<dialog id="gv" aria-label="Immagini dell’evento">
+  <div class="gv-top"><p class="gv-t" id="gv-t"></p><button type="button" class="gv-x" id="gv-x" aria-label="Chiudi">✕</button></div>
+  <figure class="gv-f"><img id="gv-i" alt=""><figcaption id="gv-c"></figcaption></figure>
+  <div class="gv-nav"><button type="button" id="gv-p" aria-label="Immagine precedente">‹</button><button type="button" id="gv-n" aria-label="Immagine successiva">›</button></div>
+</dialog>
+<style>
+.glink{font:700 14.5px Lato,sans-serif;color:var(--red);background:none;border:1px solid var(--line);border-radius:999px;padding:6px 14px;min-height:36px;margin-top:10px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.glink::before{content:"";width:15px;height:12px;border:1.5px solid currentColor;border-radius:2px;background:radial-gradient(circle at 50% 55%,currentColor 2px,transparent 2.5px)}
+.glink:hover{border-color:var(--red)}.glink .n{font-weight:400;color:var(--mute)}
+.glink:focus-visible,#gv button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+#gv{width:min(1100px,94vw);max-height:94vh;padding:16px 18px 18px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);overflow:hidden}
+#gv::backdrop{background:rgba(5,10,20,.85)}
+.gv-top{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:10px}
+.gv-t{font:20px/1.25 "Sorts Mill Goudy",Georgia,serif;margin:0}
+.gv-f{margin:0;text-align:center}
+.gv-f img{max-width:100%;max-height:72vh;object-fit:contain;display:block;margin:0 auto;background:var(--soft)}
+.gv-f figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+#gv button{background:none;border:1px solid var(--line);color:var(--red);border-radius:999px;min-width:44px;min-height:44px;font-size:22px;cursor:pointer}
+#gv button:hover{border-color:var(--red)}
+.gv-nav{display:flex;justify-content:center;gap:12px;margin-top:10px}
+</style>
+<script>
+(()=>{const dv=document.getElementById('gv'),im=document.getElementById('gv-i'),cap=document.getElementById('gv-c'),ti=document.getElementById('gv-t');let G=null,k=0;
+const show=()=>{const n=G.f.length;im.src=G.f[k];im.alt=(document.documentElement.lang==='en'?'Photo ':'Foto ')+(k+1)+' – '+G.t;cap.textContent=(k+1)+' / '+n;for(const id of['gv-p','gv-n'])document.getElementById(id).hidden=n<2};
+const go=d=>{k=(k+d+G.f.length)%G.f.length;show()};
+document.addEventListener('click',e=>{const b=e.target.closest('.glink');if(!b)return;G=window.sltGal[+b.dataset.g];k=0;ti.textContent=G.t;show();dv.showModal()});
+document.getElementById('gv-x').onclick=()=>dv.close();
+document.getElementById('gv-p').onclick=()=>go(-1);document.getElementById('gv-n').onclick=()=>go(1);
+dv.addEventListener('click',e=>{if(e.target===dv)dv.close()});
+dv.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')go(-1);if(e.key==='ArrowRight')go(1)});
+let x0=null;im.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});im.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)go(dx<0?1:-1);x0=null});
+})();
 </script>
 </body>
 </html>
