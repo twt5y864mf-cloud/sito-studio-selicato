@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio Legale Selicato | SLT Studio Legale &amp; Tributario – Bari e Brindisi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sorts+Mill+Goudy:ital@0;1&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: formale, sobrio, fotografico, come il sito attuale.
+   IDEA: le fotografie dello studio e delle due città (Petruzzelli, lungomare di Brindisi, toga, scrivania).
+   PICTURE: slider a tutta larghezza con i cinque valori dello studio sulle foto originali.
+   COLOUR and TYPE: grigio antracite del logo, bianco, oro della toga; Sorts Mill Goudy + Lato.
+   LAYOUT: barra con il logo, pagine via #hash con testata fotografica, piè di pagina con le due sedi. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141414);--ink:light-dark(#2a2a2a,#ebe8e3);--mute:light-dark(#62605c,#a9a59f);--red:light-dark(#9a7a24,#d6b45a);--slate:#4f4f4f;--slate-ink:#f4f2ee;--line:light-dark(#e4e2de,#2e2e2e);--soft:light-dark(#f4f3f1,#1b1b1b);--hl:light-dark(#fff176,#6b5f00)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Lato,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Sorts Mill Goudy","Goudy Old Style",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0 0 .5em}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(28px,3.4vw,38px)}h3{font-size:22px}
+p{max-width:68ch;margin:0 0 1em}a{color:var(--red)}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.v{background:var(--hl);color:inherit;padding:0 .2em;border-radius:2px}
+html[lang=en] .it{display:none!important}html:not([lang=en]) .en{display:none!important}
+html{scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.proto{background:var(--hl);color:#222;font-size:14px;padding:8px max(5vw,16px);text-align:center}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:20px;flex-wrap:wrap;max-width:1240px;margin:0 auto;padding:12px max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+
+.logo b{display:block;font:22px/1 "Sorts Mill Goudy",serif;font-weight:400;letter-spacing:.04em}
+.logo small{font-size:12.5px;color:var(--mute)}
+.logo .pair{display:flex;flex-direction:column;align-items:flex-start;gap:4px;font:400 18px/1.1 "Sorts Mill Goudy",Georgia,serif}
+.logo .pair>span:not(.sep){white-space:nowrap}
+.logo{flex:none}
+.logo .pair .sep{width:2.2em;height:1px;background:var(--red)}
+@media(max-width:1180px){.logo .pair{font-size:16.5px}}
+@media(max-width:380px){.logo .pair{font-size:15px}}
+nav{display:flex;flex-wrap:wrap;gap:2px 4px;margin-left:auto}
+nav a{color:var(--ink);text-decoration:none;font-size:15px;padding:10px 10px;border-bottom:2px solid transparent;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover,nav a[aria-current]{border-color:var(--red)}
+nav a:focus-visible,.btn:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.lang{display:flex;gap:2px;flex:none}
+@media(min-width:821px){.bar{flex-wrap:nowrap}nav a{padding:10px 8px}}
+.lang button{font:13px Lato,sans-serif;color:var(--mute);background:none;border:0;padding:8px 7px;min-height:44px;cursor:pointer}
+.lang button[aria-pressed=true]{color:var(--ink);font-weight:700;text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:5px}
+.lang button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+@media(max-width:820px){nav{margin-left:0;width:100%;overflow-x:auto;flex-wrap:nowrap}nav a{flex:none}}
+</style>
+<header><div class="bar">
+  <a class="logo" href="#home"><img src="img/logo.jpg" alt="Logo SLT" width="64" height="64" style="display:block"><span class="pair"><span>SLT Studio Legale &amp; Tributario</span><span class="sep" aria-hidden="true"></span><span>Studio Legale Selicato</span></span></a>
+  <nav id="nav">
+    <a href="#home">Home</a><a href="#filosofia"><span class="it">Filosofia</span><span class="en" lang="en">Philosophy</span></a><a href="#storia"><span class="it">La storia</span><span class="en" lang="en">Our history</span></a><a href="#aree"><span class="it">Aree di consulenza</span><span class="en" lang="en">Practice areas</span></a><a href="#settori"><span class="it">Settori</span><span class="en" lang="en">Sectors</span></a><a href="#team"><span class="it">Professionisti</span><span class="en" lang="en">Our people</span></a><a href="#news">News</a><a href="#rassegna"><span class="it">Rassegna sulle novità</span><span class="en" lang="en">Legal updates</span></a><a href="#contatti"><span class="it">Contatti</span><span class="en" lang="en">Contacts</span></a>
+  </nav>
+  <span class="lang" role="group" aria-label="Lingua / Language"><button type="button" data-l="it" lang="it">IT</button><button type="button" data-l="en" lang="en">EN</button></span>
+</div></header>
+
+<main>
+<!-- HOME -->
+<style>
+.slider{position:relative;background:#222;color:#fff}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;min-width:0;scroll-snap-align:start;position:relative;height:clamp(420px,72vh,680px);display:flex;align-items:flex-end}
+.slide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.slide::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 35%,rgba(0,0,0,.72))}
+.cap{position:relative;z-index:1;max-width:1240px;width:100%;margin:0 auto;padding:0 max(5vw,16px) 64px}
+.cap small{display:block;font-size:14px;opacity:.85;margin-bottom:6px}
+.cap h2{font-size:clamp(34px,5vw,52px);margin-bottom:.3em}
+.cap p{max-width:62ch;font-size:16.5px;color:#eee;margin:0}
+.arrows{position:absolute;right:max(5vw,16px);bottom:18px;z-index:2;display:flex;gap:8px}
+.arrows button{width:44px;height:44px;border:1px solid rgba(255,255,255,.7);background:rgba(0,0,0,.25);color:#fff;font-size:20px;cursor:pointer;border-radius:2px}
+.arrows button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:10px 20px;background:var(--slate);color:#fff;text-decoration:none;border-radius:2px;font-weight:700;font-size:15px}
+.vals{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border-top:1px solid var(--line)}
+.vals div{padding:24px 20px 8px;border-right:1px solid var(--line)}.vals div:last-child{border:0}
+.vals h3{color:var(--red);font-size:21px}.vals p{font-size:15px;color:var(--mute)}
+.intro{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.intro img{width:100%;height:auto;display:block}
+.sedi{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.sede{padding-top:0}
+.sede figure{margin:0 0 16px;aspect-ratio:16/9;overflow:hidden}.sede figure img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:900px){.vals{grid-template-columns:repeat(2,minmax(0,1fr))}.vals div{border-right:0;border-bottom:1px solid var(--line)}}
+@media(max-width:600px){.sedi,.vals,.intro{grid-template-columns:minmax(0,1fr)}.cap{padding-bottom:76px}}
+</style>
+<section id="p-home" class="page">
+  <div class="slider" aria-roledescription="carosello" aria-label="I valori dello studio">
+    <div class="track" id="track" tabindex="0"></div>
+    <div class="arrows"><button id="prev" aria-label="Immagine precedente">‹</button><button id="next" aria-label="Immagine successiva">›</button></div>
+  </div>
+  <div class="band"><div class="wrap intro">
+    <div><div class="it"><h1>Lo studio legale</h1><p>Siamo convinti che siano le relazioni umane, oltre ovviamente alle competenze professionali, a poter garantire i migliori risultati ai nostri clienti.</p><a class="btn" href="#filosofia">Scopri la nostra filosofia</a></div><div class="en" lang="en"><h1>The law firm</h1><p>We believe that human relationships, together of course with professional expertise, are what secure the best results for our clients.</p><a class="btn" href="#filosofia">Discover our philosophy</a></div></div>
+    <img src="img/scrivania.jpg" alt="Penne stilografiche e calamai sulla scrivania dello studio" width="800" height="396">
+  </div></div>
+  
+  <div class="band" style="background:var(--soft)"><div class="wrap">
+    <h2><span class="it">Chi siamo</span><span class="en" lang="en">About us</span></h2>
+    <p class="it">Da due generazioni, gli avvocati dello Studio Legale Selicato si occupano di consulenza e tutela dei diritti. Le due sedi dello studio riuniscono professionisti con differenti profili specialistici e con notevole esperienza negli ambiti di rispettiva competenza.</p><p class="en" lang="en">For two generations, the lawyers of Studio Legale Selicato have advised clients and protected their rights. The firm's two offices bring together professionals with different specialist profiles and considerable experience in their respective fields.</p>
+    <div class="sedi">
+      <div class="sede"><figure><img src="img/petruzzelli.jpg" alt="Il Teatro Petruzzelli a Bari" loading="lazy"></figure><h3>Bari · Via Melo da Bari, 35</h3><p class="it">La sede barese si occupa in prevalenza di diritto tributario, societario e fallimentare. Notevole l’esperienza maturata nella gestione dei fondi pubblici e degli investimenti privati nonché, più in generale, nel comparto del diritto finanziario. Intensi i rapporti di collaborazione col sistema pubblico e privato della ricerca, a favore del quale i professionisti dello Studio erogano assidua attività consulenziale.</p><p class="en" lang="en">The Bari office focuses mainly on tax, corporate and insolvency law. It has gained considerable experience in the management of public funds and private investments and, more generally, in financial law. It works closely with the public and private research system, to which the firm's professionals provide ongoing advice.</p></div>
+      <div class="sede"><figure><img src="img/brindisi.jpg" alt="Il lungomare di Brindisi" loading="lazy"></figure><h3>Brindisi · Via Barletta, 21</h3><p class="it">Gli Avvocati impegnati sulla sede di Brindisi si dedicano principalmente all’attività stragiudiziale e al contenzioso civile e del lavoro, alla tutela giuridica dell’impresa, ai rapporti tra soggetti privati, all’attività di risarcimento danni, alle relazioni tra cittadino e PA e alla tutela dei diritti della persona e del patrimonio individuale. Numerosi i rapporti di consulenza stabile con aziende, anche sovranazionali, leader nei settori industria, media, utilities e appartenenti al sistema bancario, che vengono rappresentate innanzi all’Autorità Giudiziaria, in ogni stato e grado. Notevole l’esperienza maturata nell’ambito delle procedure concorsuali. Un settore di forte competenza specialistica riguarda il diritto di famiglia e il diritto canonico, da tempo patrocinato avanti ai Tribunali ecclesiastici.</p><p class="en" lang="en">The lawyers of the Brindisi office mainly handle out-of-court matters and civil and employment litigation, the legal protection of businesses, relations between private parties, damages claims, relations between citizens and public administration, and the protection of personal rights and individual assets. The office provides ongoing advice to companies, including multinationals, leading in industry, media, utilities and banking, which it represents before the courts at every stage and level. It has considerable experience in insolvency proceedings. A highly specialised area is family law and canon law, long practised before the ecclesiastical courts.</p></div>
+    </div>
+    <p class="it">Lealtà, vicinanza, spirito di collaborazione e trasparenza costituiscono i valori cardine che, da oltre 60 anni, guidano lo Studio. L’obiettivo non è mai cambiato: comprendere appieno le esigenze, le sfide e i desideri dei clienti per poter offrire soluzioni personalizzate e su misura in grado di accompagnare le imprese in ogni fase della loro vita.</p><p class="en" lang="en">Loyalty, closeness, a collaborative spirit and transparency are the core values that have guided the firm for over 60 years. Our goal has never changed: to fully understand our clients' needs, challenges and aspirations, so as to offer tailored solutions that support businesses at every stage of their life.</p>
+    <p class="it">SLT Studio Legale Tributario può fare affidamento anche su consolidate relazioni con altri primari studi legali italiani e professori universitari, che esercitano la loro pratica professionale in materie specialistiche, così da assicurare un’assistenza globale e a 360 gradi per soddisfare ogni tipo di necessità. Un approccio dinamico e innovativo, sempre teso all’eccellenza nella scelta dei professionisti e nei servizi offerti, dove l’attenzione al cliente, la capacità di ascolto e l’alto livello di collaborazione sono elementi fondamentali per la costruzione di ogni grande successo.</p><p class="en" lang="en">SLT Studio Legale Tributario can also rely on long-standing relationships with other leading Italian law firms and university professors practising in specialist fields, ensuring comprehensive, all-round assistance for every need. Ours is a dynamic and innovative approach, always aiming for excellence in the choice of professionals and services, in which attention to the client, the ability to listen and close collaboration are the foundations of every success.</p>
+  </div></div>
+  <style>.hn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px)}.hn h2{margin-bottom:.3em}.hn .item{grid-template-columns:minmax(0,1fr);gap:6px;padding:18px 0}.hn .item h3{font-size:21px}.hn .more{margin-top:14px;font-weight:700}.hn .more a{text-decoration:none}.hn .more a:hover{text-decoration:underline}@media(max-width:760px){.hn{grid-template-columns:minmax(0,1fr)}}</style>
+  <div class="band"><div class="wrap hn">
+    <div><h2>News</h2><div id="news-home" class="newslist"></div><p class="more"><a href="#news"><span class="it">Tutte le notizie</span><span class="en" lang="en">All news</span> →</a></p></div>
+    <div><h2><span class="it">Rassegna sulle novità</span><span class="en" lang="en">Legal updates</span></h2><div id="rass-home" class="newslist"></div><p class="more"><a href="#rassegna"><span class="it">Tutta la rassegna</span><span class="en" lang="en">All updates</span> →</a></p></div>
+  </div></div>
+</section>
+
+<!-- PAGINE INTERNE -->
+<style>
+.ph{position:relative;color:#fff;min-height:300px;display:flex;align-items:flex-end;background:#333 var(--img) center/cover no-repeat}.ph::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.1),rgba(0,0,0,.68))}.ph .wrap{position:relative;width:100%}.ph h1{margin:0}.ph p{color:#eee;margin:.4em 0 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:28px}
+.card{border-top:1px solid var(--line);padding-top:18px}
+.card h3{margin-bottom:.35em}.card p{font-size:15.5px}
+.person .role{color:var(--red);font-size:14px;font-weight:700;margin-bottom:.6em}
+.card.person{border-top:0;padding-top:0}.pf{margin:0 0 16px;aspect-ratio:19/20;overflow:hidden;background:var(--soft)}.pf img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}.person:hover .pf img{transform:scale(1.03)}
+.person .mail{font-size:14.5px}
+.newslist{display:grid;gap:0}
+.item{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:24px;padding:22px 0;border-top:1px solid var(--line)}
+.item time{font:20px/1.2 "Sorts Mill Goudy",serif;color:var(--red);white-space:nowrap}
+.item h3{font-size:22px}.item p{font-size:15.5px;margin-bottom:.4em}.src{font-size:14px;color:var(--mute)}
+.tag{display:inline-block;font-size:13px;color:var(--mute);border:1px solid var(--line);padding:1px 8px;border-radius:20px;margin-right:6px}
+.contact{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
+.contact dl{display:grid;grid-template-columns:6em minmax(0,1fr);gap:6px 12px;margin:0}.contact dt{color:var(--mute)}.contact dd{margin:0;white-space:nowrap}
+form{display:grid;gap:12px;max-width:560px;margin-top:8px}
+label{font-size:14px;color:var(--mute)}input,textarea{width:100%;font:16px Lato,sans-serif;padding:11px 12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:2px}
+input:focus,textarea:focus{outline:2px solid var(--red);outline-offset:1px}
+#fmsg{font-size:15px}
+@media(max-width:600px){.item{grid-template-columns:minmax(0,1fr);gap:4px}.contact{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<section id="p-filosofia" class="page" hidden>
+  <div class="ph band" style="--img:url(img/scrivania.jpg)"><div class="wrap"><h1><span class="it">La filosofia: People First</span><span class="en" lang="en">Our philosophy: People First</span></h1><p><span class="it">Siamo convinti che siano le relazioni umane, oltre ovviamente alle competenze professionali, a poter garantire i migliori risultati ai nostri clienti.</span><span class="en" lang="en">We believe that human relationships, together of course with professional expertise, are what secure the best results for our clients.</span></p></div></div>
+  <style>.fil{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}.fil figure{margin:6px 0 0;position:sticky;top:130px}.fil img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:42% center;display:block}@media(max-width:760px){.fil{grid-template-columns:minmax(0,1fr)}.fil figure{position:static;order:-1}.fil img{aspect-ratio:4/3;object-position:center 30%}}</style>
+  <div class="band"><div class="wrap fil"><div>
+    <p class="it">Essere dei buoni avvocati per noi di SLT Studio Legale Tributario significa comprendere che tecnicismi e nozioni da soli non bastano: alla base del nostro operato devono convivere sempre forte impegno, passione e soprattutto grande empatia con i clienti. Per svolgere al meglio la nostra attività, infatti, dobbiamo essere capaci di capire il loro punto di vista, comprendere le loro esigenze e comportarci in maniera chiara ed aperta, in totale trasparenza. Solo così possiamo creare un rapporto solido, per una collaborazione che sia basata prima di tutto sulla fiducia e sul reciproco rispetto.</p><p class="en" lang="en">For us at SLT Studio Legale Tributario, being good lawyers means understanding that technical skill and knowledge alone are not enough: our work must always combine strong commitment, passion and, above all, real empathy with our clients. To do our job well, we must understand their point of view and their needs, and act clearly and openly, with complete transparency. Only in this way can we build a solid relationship and a collaboration based first and foremost on trust and mutual respect.</p>
+    <p class="it">Da qui nasce la filosofia di SLT Studio Legale Tributario, quella che abbiamo chiamato “People First”: i clienti sono persone e per noi le persone vengono prima di tutto. Siamo convinti che un approccio più umano, più accogliente e più comprensivo alla nostra professione sia il valore aggiunto che ci permette una crescita continua.</p><p class="en" lang="en">This is the origin of the SLT Studio Legale Tributario philosophy, which we call “People First”: clients are people, and for us people come first. We believe that a more human, welcoming and understanding approach to our profession is the added value that allows us to keep growing.</p>
+    <p class="it">Il nostro obiettivo è rassicurare il cliente e trasmettere la certezza che ci prenderemo cura delle sue esigenze in ogni dettaglio, spingendoci ben oltre la semplice assistenza tecnica. Viviamo una grande responsabilità quando assistiamo i nostri clienti: per questo vogliamo dedicare loro tutto il tempo necessario per comprendere ogni sfumatura della nostra attività e arrivare alla meta con la giusta consapevolezza.</p><p class="en" lang="en">Our aim is to reassure clients and give them the certainty that we will take care of their needs in every detail, going well beyond mere technical assistance. We feel a great responsibility when we assist our clients: that is why we give them all the time they need to understand every aspect of our work and to reach the goal with full awareness.</p>
+    <p class="it">Prendendoci cura delle persone, sviluppiamo rapporti personali e professionali basati sulla fiducia. Questo rende il percorso che faremo insieme meno complesso per entrambi.</p><p class="en" lang="en">By taking care of people, we build personal and professional relationships based on trust. This makes the path we walk together less complex for both of us.</p>
+    <p class="it">SLT Studio Legale Tributario è tutto questo: un team di professionisti esperti in cui ogni cliente viene sempre valorizzato come persona e non come numero. Mettervi al primo posto significa per noi comprendere le vostre necessità, comunicare in maniera efficace, elaborare attività personalizzate su misura e garantire che l’assistenza legale sia allineata con i vostri obiettivi di partenza.</p><p class="en" lang="en">SLT Studio Legale Tributario is all this: a team of expert professionals in which every client is always valued as a person, not as a number. Putting you first means understanding your needs, communicating effectively, developing tailored solutions and making sure our legal assistance is aligned with your goals.</p>
+    <p class="it">Solo una forte relazione e una costante collaborazione possono portare al risultato ambito.</p><p class="en" lang="en">Only a strong relationship and constant collaboration can lead to the desired result.</p>
+</div>
+    <figure><img src="img/storia-scrivania-2.jpg" alt="L’Avv. Oronza Gioia nella sede di Brindisi" loading="lazy"></figure>
+  </div></div>
+</section>
+
+<section id="p-storia" class="page" hidden>
+  <div class="ph band" style="--img:url(img/brindisi.jpg)"><div class="wrap"><h1><span class="it">La nostra storia</span><span class="en" lang="en">Our history</span></h1><p><span class="it">Da oltre 60 anni, due generazioni di avvocati al servizio di persone e imprese.</span><span class="en" lang="en">For over 60 years, two generations of lawyers serving people and businesses.</span></p></div></div>
+  <div class="band"><div class="wrap">
+    <p class="it">Il nostro successo è radicato nei nostri valori fondamentali. Indipendenza, alta qualità dell’assistenza legale, integrità, forte impegno in ciascun mandato ricevuto, approccio pragmatico, rispetto e vicinanza nei confronti dei clienti sono i principi cardine che definiscono l’essenza di SLT Studio Legale Tributario sia come brand, sia come team di persone che ne fanno parte.</p><p class="en" lang="en">Our success is rooted in our core values. Independence, high-quality legal assistance, integrity, strong commitment to every mandate, a pragmatic approach, and respect and closeness to our clients are the principles that define SLT Studio Legale Tributario, both as a brand and as a team of people.</p>
+    <p class="it">Da due generazioni, gli avvocati dello Studio Legale Selicato si occupano di consulenza e tutela dei diritti. Le due sedi dello studio riuniscono professionisti con differenti profili specialistici e con notevole esperienza negli ambiti di rispettiva competenza.</p><p class="en" lang="en">For two generations, the lawyers of Studio Legale Selicato have advised clients and protected their rights. The firm's two offices bring together professionals with different specialist profiles and considerable experience in their respective fields.</p>
+    <p class="it">Lo studio si dedica principalmente all’attività stragiudiziale e al contenzioso civile e del lavoro, alla tutela giuridica dell’impresa, ai rapporti tra soggetti privati, all’attività di risarcimento danni, alle relazioni tra cittadino e PA e alla tutela dei diritti della persona e del patrimonio individuale. Numerosi i rapporti di consulenza stabile con aziende, anche sovranazionali, leader nei settori industria, media, utilities e appartenenti al sistema bancario, che vengono rappresentate innanzi all’Autorità Giudiziaria, in ogni stato e grado. Notevole l’esperienza maturata nell’ambito delle procedure concorsuali.</p><p class="en" lang="en">The firm mainly handles out-of-court matters and civil and employment litigation, the legal protection of businesses, relations between private parties, damages claims, relations between citizens and public administration, and the protection of personal rights and individual assets. It provides ongoing advice to companies, including multinationals, leading in industry, media, utilities and banking, which it represents before the courts at every stage and level. It has considerable experience in insolvency proceedings.</p>
+    <p class="it">Un settore di forte competenza specialistica dello Studio riguarda il diritto di famiglia e il diritto canonico.</p><p class="en" lang="en">A highly specialised area of the firm is family law and canon law.</p>
+    <p class="it">Intensi i rapporti di collaborazione col sistema pubblico e privato della ricerca, a favore del quale i professionisti dello Studio erogano assidua attività consulenziale.</p><p class="en" lang="en">The firm works closely with the public and private research system, to which its professionals provide ongoing advice.</p>
+    <p class="it">Lavorare in SLT significa prima di tutto imparare a rapportarsi con il cliente, cercando di comprendere un problema per farsene carico con dedizione e con l’obiettivo di risolverlo al meglio, nell’esclusivo interesse del cliente.</p><p class="en" lang="en">Working at SLT means, first of all, learning how to relate to clients: understanding a problem and taking charge of it with dedication, with the aim of solving it in the best way and solely in the client’s interest.</p>
+    <style>.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:clamp(24px,4vw,48px)}.gal figure{margin:0;overflow:hidden;background:var(--soft);height:clamp(260px,30vw,420px)}.gal img{width:100%;height:100%;object-fit:cover;display:block}.gal .gp{height:clamp(220px,24vw,340px)}@media(max-width:760px){.gal{grid-template-columns:minmax(0,1fr)}.gal figure{height:260px}.gal .gp{height:340px}}</style>
+    <div class="gal">
+      <figure><img src="img/storia-toga-oro-zoom.jpg" alt="Nella libreria della sede di Brindisi, la targa della Toga d’oro 2017 e la fotografia dell’Avv. Teodoro Selicato" loading="lazy"></figure>
+      <figure><img src="img/storia-scrivania-1.jpg" alt="L’Avv. Francesco Selicato alla scrivania nella sede di Brindisi" loading="lazy" style="object-position:center 30%"></figure>
+      <figure><img src="img/storia-gianluca-scrivania.jpg" alt="L’Avv. Prof. Gianluca Selicato alla scrivania nella sede di Bari" loading="lazy" style="object-position:35% center"></figure>
+    </div>
+    <p class="src" style="margin-top:12px"><span class="it">Nella libreria della sede di Brindisi, la Toga d’oro conferita nel 2017 dall’Ordine degli Avvocati di Brindisi all’Avv. Teodoro Selicato, fondatore dello Studio, per i cinquant’anni di professione.</span><span class="en" lang="en">In the bookcase of the Brindisi office, the Golden Gown awarded in 2017 by the Brindisi Bar to Avv. Teodoro Selicato, founder of the firm, for fifty years in the profession.</span></p>
+  </div></div>
+</section>
+
+<section id="p-aree" class="page" hidden>
+  <div class="ph band" style="--img:url(img/toga.jpg)"><div class="wrap"><h1><span class="it">Aree di consulenza</span><span class="en" lang="en">Practice areas</span></h1><p><span class="it">Consulenza specializzata e assistenza a persone fisiche e giuridiche, nazionali ed estere, nella gestione ordinaria e straordinaria dell’impresa.</span><span class="en" lang="en">Specialist advice and assistance to individuals and companies, Italian and foreign, in the ordinary and extraordinary management of their business.</span></p></div></div>
+  <div class="band"><div class="wrap">
+    <p class="it">Forniamo consulenza specializzata ed assistenza in materia di diritto societario e di impresa, affiancando persone fisiche e persone giuridiche, nazionali ed estere, nella gestione ordinaria e straordinaria dell’impresa, in tutte le fasi delle relative attività. Grazie all’ampia copertura del territorio e ai rapporti consolidati con studi e professionisti internazionali siamo in grado di offrire un’assistenza completa alle imprese per ogni loro richiesta di natura legale.</p><p class="en" lang="en">We provide specialist advice and assistance in corporate and business law, supporting individuals and companies, Italian and foreign, in the ordinary and extraordinary management of their business at every stage. Thanks to our wide territorial coverage and long-standing relationships with international firms and professionals, we can offer businesses complete assistance for any legal need.</p>
+    <p class="it">SLT Studio Legale Tributario è in grado di offrire il team di professionisti di volta in volta più appropriato e con l’esperienza necessaria per assistervi al meglio, con una consulenza personalizzata, progettata su misura per le vostre specifiche necessità, sia a livello tecnico, sia per quanto riguarda il puntuale rispetto delle tempistiche desiderate.</p><p class="en" lang="en">SLT Studio Legale Tributario can provide the most suitable team of professionals, with the experience needed to assist you, offering personalised advice designed around your specific needs, both technically and in meeting the required timeframes.</p>
+    <div class="cards" id="aree"></div>
+  </div></div>
+</section>
+
+<section id="p-settori" class="page" hidden>
+  <div class="ph band" style="--img:url(img/toro.jpg)"><div class="wrap"><h1><span class="it">Settori</span><span class="en" lang="en">Sectors</span></h1><p><span class="it">Gestione del rischio, ristrutturazione del debito, passaggio generazionale.</span><span class="en" lang="en">Risk management, debt restructuring, generational transition.</span></p></div></div>
+  <div class="band"><div class="wrap"><div class="cards" id="settori"></div></div></div>
+</section>
+
+<section id="p-team" class="page" hidden>
+  <div class="ph band" style="--img:url(img/petruzzelli.jpg)"><div class="wrap"><h1><span class="it">Professionisti</span><span class="en" lang="en">Our people</span></h1><p><span class="it">La principale risorsa dello Studio sono le persone che lo compongono.</span><span class="en" lang="en">The firm's main resource is the people who make it up.</span></p></div></div>
+  <div class="band"><div class="wrap">
+    <p class="it">Anche per quanto riguarda il nostro team, in SLT vale la filosofia del “People First”: vogliamo mettere le persone al centro perché la nostra priorità è la cura di ogni aspetto della loro crescita professionale ed umana. Dalla formazione, alla crescita e valorizzazione dei talenti, alla tutela della salute e della sicurezza fino alla creazione di un ambiente di lavoro collaborativo, positivo e bilanciato, sempre nel rispetto della vita privata di ciascuno.</p><p class="en" lang="en">Our “People First” philosophy also applies to our team: we put people at the centre because our priority is to take care of every aspect of their professional and personal growth. From training to developing talent, from health and safety to a collaborative, positive and balanced working environment, always respecting everyone’s private life.</p>
+    <p class="it">Lo Studio valorizza non solo le competenze tecniche, ma anche le attitudini e le soft skills delle nostre risorse. Per soddisfare richieste sempre più specifiche è per noi oggi imprescindibile saper fare gioco di squadra, combinare le competenze individuali e fornire un servizio completo sotto ogni punto di vista. Ogni team di lavoro in SLT viene guidato da un avvocato senior che orienta le azioni del gruppo, motivandolo e coordinandone gli sforzi.</p><p class="en" lang="en">The firm values not only technical skills but also the attitudes and soft skills of its people. To meet increasingly specific requests, teamwork is essential: combining individual skills and providing a complete service from every point of view. Every SLT team is led by a senior lawyer who guides the group, motivating it and coordinating its efforts.</p>
+    <p class="it">SLT è molto più che un semplice studio legale: è una squadra di professionisti che lavorano bene insieme, in uno spirito di solidale collaborazione e di continuo confronto dialettico.</p><p class="en" lang="en">SLT is much more than a law firm: it is a team of professionals who work well together, in a spirit of collaboration and constant dialogue.</p>
+    <h2 style="margin-top:1.2em"><span class="it">Il nostro team</span><span class="en" lang="en">Our team</span></h2>
+    <div class="cards" id="team"></div>
+  </div></div>
+</section>
+
+<section id="p-news" class="page" hidden>
+  <div class="ph band" style="--img:url(img/scrivania.jpg)"><div class="wrap"><h1><span class="it">News</span><span class="en" lang="en">News</span></h1><p><span class="it">Attività scientifica, convegni e novità professionali dello Studio.</span><span class="en" lang="en">Academic work, conferences and professional news from the firm.</span></p></div></div>
+  <div class="band"><div class="wrap"><div class="nw"><figure class="nwf"><img src="img/news-convegno.jpg" alt="L’Avv. Prof. Gianluca Selicato relatore a un convegno" loading="lazy"></figure><div id="news-all" class="newslist"></div></div><style>.nw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:clamp(24px,4vw,56px);align-items:start}.nwf{margin:22px 0 0;position:sticky;top:130px}.nwf img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center 40%;display:block}.nwf figcaption{font-size:14px;color:var(--mute);padding-top:8px}@media(max-width:760px){.nw{grid-template-columns:minmax(0,1fr)}.nwf{position:static}.nwf img{aspect-ratio:4/3}}</style>
+    <p class="src en" lang="en" style="margin-top:20px">News items are published in Italian.</p>
+  </div></div>
+</section>
+
+<section id="p-rassegna" class="page" hidden>
+  <div class="ph band" style="--img:url(img/toga.jpg)"><div class="wrap"><h1><span class="it">Rassegna sulle novità</span><span class="en" lang="en">Legal updates</span></h1></div></div>
+  <style>
+.rs-bar{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;padding-bottom:20px;margin-bottom:32px;border-bottom:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:15px Lato,sans-serif;min-height:44px;padding:8px 18px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.chip:hover{border-color:var(--red)}
+.chip:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.chip .n{color:var(--mute);font-size:13px}
+.chip[aria-pressed=true]{background:var(--slate);border-color:var(--slate);color:#fff}
+.chip[aria-pressed=true] .n{color:#d8d6d2}
+.rs-n{font-size:15px;color:var(--mute);white-space:nowrap}
+.lead{display:grid;grid-template-columns:minmax(0,11rem) minmax(0,1fr);gap:clamp(20px,4vw,56px);padding:clamp(24px,4vw,48px);background:var(--soft);margin-bottom:16px}
+.lead .day{font:clamp(72px,9vw,112px)/.85 "Sorts Mill Goudy",Georgia,serif;color:var(--red)}
+.lead .day.sm{font-size:40px;line-height:1}
+.lead .mon{font-size:16px;color:var(--mute);margin-top:12px;white-space:nowrap}
+.lead .kick{font-size:14px;color:var(--mute);margin-bottom:10px}
+.lead h2{font-size:clamp(28px,3.4vw,40px);margin:.3em 0 .55em}
+.lead p{font-size:17px;max-width:68ch}
+.rs-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px}
+.rcard{display:flex;flex-direction:column;padding:26px 0 30px;border-bottom:1px solid var(--line)}
+.rcard .top{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.rcard time{font:24px/1 "Sorts Mill Goudy",Georgia,serif;color:var(--red);white-space:nowrap}
+.rcard h3{font-size:24px;margin:.55em 0 .45em}
+.rcard p{font-size:15.5px}
+.rsrc{margin-top:auto;padding-top:6px;font-size:14px;color:var(--mute)}
+.rsrc a{font-weight:700;text-decoration:none}
+.rsrc a:hover{text-decoration:underline}
+.tg{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;color:var(--ink)}
+.tg::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--c,var(--red));flex:none}
+@media(max-width:760px){.rs-grid{grid-template-columns:minmax(0,1fr)}.lead{grid-template-columns:minmax(0,1fr);gap:8px}.lead .day{font-size:64px}.lead .dt{display:flex;align-items:baseline;gap:14px}.lead .mon{margin-top:0}}
+  </style>
+  <div class="band"><div class="wrap">
+    <div class="rs-bar"><div class="chips" id="rs-chips" role="group" aria-label="Filtra per materia"></div><span class="rs-n" id="rs-n"></span></div>
+    <div id="rassegna-all"></div>
+    <p class="src en" lang="en" style="margin-top:20px">Weekly updates on tax, corporate and insolvency law, published in Italian.</p>
+  </div></div>
+</section>
+
+<section id="p-contatti" class="page" hidden>
+  <div class="ph band" style="--img:url(img/cattedrale-brindisi.jpg);background-position:center 30%"><div class="wrap"><h1><span class="it">Contatti</span><span class="en" lang="en">Contacts</span></h1><p><span class="it">Le nostre sedi di Bari e Brindisi.</span><span class="en" lang="en">Our offices in Bari and Brindisi.</span></p></div></div>
+  <div class="band"><div class="wrap">
+    <div class="contact">
+      <div class="sede"><figure><img src="img/petruzzelli.jpg" alt="Il Teatro Petruzzelli a Bari" loading="lazy"></figure><h3>Bari</h3><dl><dt><span class="it">Indirizzo</span><span class="en" lang="en">Address</span></dt><dd>Via Melo da Bari, 35 – 70122</dd><dt>Tel./fax</dt><dd>+39 080.5212873</dd><dt>Email</dt><dd><a href="mailto:info.ba@studiolegaleselicato.it">info.ba@studiolegaleselicato.it</a></dd></dl></div>
+      <div class="sede"><figure><img src="img/brindisi.jpg" alt="Il lungomare di Brindisi" loading="lazy"></figure><h3>Brindisi</h3><dl><dt><span class="it">Indirizzo</span><span class="en" lang="en">Address</span></dt><dd>Via Barletta, 21 – 72100</dd><dt>Tel.</dt><dd>+39 0831.527962</dd><dt>Fax</dt><dd>+39 0831.526686</dd><dt>Email</dt><dd><a href="mailto:info.br@studiolegaleselicato.it">info.br@studiolegaleselicato.it</a></dd></dl></div>
+    </div>
+    <h2 style="margin-top:1.4em"><span class="it">Contattaci</span><span class="en" lang="en">Contact us</span></h2>
+    <form id="form">
+      <div><label for="f-n"><span class="it">Nome e cognome</span><span class="en" lang="en">Full name</span></label><input id="f-n" required autocomplete="name"></div>
+      <div><label for="f-e">Email</label><input id="f-e" type="email" required autocomplete="email"></div>
+      <div><label for="f-m"><span class="it">Messaggio</span><span class="en" lang="en">Message</span></label><textarea id="f-m" rows="5" required></textarea></div>
+      <div><button class="btn" type="submit" style="border:0;cursor:pointer"><span class="it">Invia richiesta</span><span class="en" lang="en">Send request</span></button></div>
+      <p class="src"><span class="it">Inviando la richiesta dichiara di aver letto l’<a href="#privacy">informativa sulla privacy</a>.</span><span class="en" lang="en">By sending this request you confirm you have read our <a href="#privacy">privacy policy</a>.</span></p>
+      <p id="fmsg" class="src"><span class="it">Il messaggio si aprirà nel Suo programma di posta, indirizzato alla sede di Bari. In alternativa può scrivere a info.ba@studiolegaleselicato.it o info.br@studiolegaleselicato.it.</span><span class="en" lang="en">Your message will open in your email app, addressed to our Bari office. You can also write to info.ba@studiolegaleselicato.it or info.br@studiolegaleselicato.it.</span></p>
+    </form>
+  </div></div>
+</section>
+<style>.legaltext{max-width:760px}.legaltext h2{font-size:clamp(24px,2.6vw,30px);margin-top:1.4em}.legaltext p,.legaltext li{font-size:16px}.legaltext ul{padding-left:1.2em;margin:0 0 1em}</style>
+<section id="p-privacy" class="page" hidden>
+  <div class="band"><div class="wrap legaltext">
+    <div class="it">
+      <h1>Informativa sul trattamento dei dati personali</h1>
+      <p class="src">Ai sensi dell’art. 13 del Regolamento (UE) 2016/679 (GDPR) · aggiornata al dicembre 2026</p>
+      <h2>Titolari del trattamento</h2>
+      <p>SLT Studio Legale Tributario – Studio Legale Selicato e Avv. Prof. Gianluca Selicato (g.selicato@studiolegaleselicato.it), con sedi in Bari, Via Melo da Bari, 35 – 70122 (info.ba@studiolegaleselicato.it) e in Brindisi, Via Barletta, 21 – 72100 (info.br@studiolegaleselicato.it).</p>
+      <h2>Dati trattati</h2>
+      <ul>
+        <li><b>Dati di navigazione.</b> I sistemi che ospitano il sito registrano, per il funzionamento e la sicurezza del servizio, dati tecnici come l’indirizzo IP, la data e l’ora della richiesta e la pagina visitata.</li>
+        <li><b>Dati forniti volontariamente.</b> Nome, indirizzo email e ogni altra informazione contenuta nei messaggi inviati tramite il modulo di contatto o agli indirizzi email dello Studio.</li>
+      </ul>
+      <p>Si invita a non inserire nel modulo dati particolari (ad esempio relativi alla salute) o dati giudiziari: le informazioni necessarie all’incarico saranno raccolte nel successivo colloquio con il professionista.</p>
+      <h2>Finalità e basi giuridiche</h2>
+      <ul>
+        <li>Rispondere alle richieste e fornire le informazioni domandate, anche in vista del conferimento di un incarico (art. 6, par. 1, lett. b, GDPR).</li>
+        <li>Garantire la sicurezza e il corretto funzionamento del sito (legittimo interesse, art. 6, par. 1, lett. f, GDPR).</li>
+        <li>Adempiere a obblighi di legge (art. 6, par. 1, lett. c, GDPR).</li>
+      </ul>
+      <p>Il conferimento dei dati richiesti nel modulo è necessario per ricevere una risposta; in mancanza, non sarà possibile dare seguito alla richiesta.</p>
+      <h2>Modalità e tempi di conservazione</h2>
+      <p>I dati sono trattati con strumenti elettronici e misure di sicurezza adeguate. I dati di navigazione sono conservati dal fornitore del servizio di hosting per il tempo strettamente necessario alla sicurezza del sito. I dati delle richieste sono conservati per il tempo necessario a gestirle; se non segue alcun incarico, sono cancellati entro 12 mesi. In caso di incarico, i dati sono trattati secondo l’informativa consegnata al cliente.</p>
+      <h2>Destinatari</h2>
+      <p>I dati possono essere trattati dai professionisti e dal personale dello Studio, tenuti al segreto professionale, e dai fornitori dei servizi di hosting e di posta elettronica, nominati responsabili del trattamento. I dati non sono diffusi. Il fornitore di hosting (Cloudflare) può trattare dati anche fuori dall’Unione europea, sulla base dell’EU-U.S. Data Privacy Framework o delle clausole contrattuali standard approvate dalla Commissione europea.</p>
+      <h2>Diritti dell’interessato</h2>
+      <p>L’interessato può chiedere in ogni momento l’accesso ai propri dati, la rettifica, la cancellazione, la limitazione del trattamento e la portabilità, e può opporsi al trattamento (artt. 15-22 GDPR), scrivendo agli indirizzi indicati sopra. Ha inoltre diritto di proporre reclamo al Garante per la protezione dei dati personali (www.garanteprivacy.it).</p>
+    </div>
+    <div class="en" lang="en">
+      <h1>Privacy policy</h1>
+      <p class="src">Pursuant to Article 13 of Regulation (EU) 2016/679 (GDPR). The Italian version prevails.</p>
+      <h2>Data controllers</h2>
+      <p>SLT Studio Legale Tributario – Studio Legale Selicato and Avv. Prof. Gianluca Selicato (g.selicato@studiolegaleselicato.it), with offices in Bari, Via Melo da Bari, 35 – 70122 (info.ba@studiolegaleselicato.it) and Brindisi, Via Barletta, 21 – 72100 (info.br@studiolegaleselicato.it).</p>
+      <h2>Data processed</h2>
+      <ul>
+        <li><b>Browsing data.</b> The systems hosting the website record technical data such as IP address, date and time of the request and the page visited, for the operation and security of the service.</li>
+        <li><b>Data you provide.</b> Your name, email address and any other information in messages sent through the contact form or to the firm's email addresses.</li>
+      </ul>
+      <p>Please do not include special categories of data (such as health data) or data relating to criminal matters in the form: the information needed for an engagement will be collected in a later meeting with the lawyer.</p>
+      <h2>Purposes and legal bases</h2>
+      <ul>
+        <li>Answering your requests, including with a view to a possible engagement (Art. 6(1)(b) GDPR).</li>
+        <li>Ensuring the security and proper functioning of the website (legitimate interest, Art. 6(1)(f) GDPR).</li>
+        <li>Complying with legal obligations (Art. 6(1)(c) GDPR).</li>
+      </ul>
+      <h2>Retention</h2>
+      <p>Browsing data are kept by the hosting provider only as long as needed for security. Request data are kept as long as needed to handle the request and, if no engagement follows, deleted within 12 months.</p>
+      <h2>Recipients</h2>
+      <p>Data may be processed by the firm's lawyers and staff, bound by professional secrecy, and by hosting and email providers acting as processors. Data are not disclosed to the public. The hosting provider (Cloudflare) may process data outside the EU under the EU-U.S. Data Privacy Framework or the European Commission's standard contractual clauses.</p>
+      <h2>Your rights</h2>
+      <p>You may at any time request access, rectification, erasure, restriction or portability of your data, and object to processing (Articles 15-22 GDPR), by writing to the addresses above. You also have the right to lodge a complaint with the Italian Data Protection Authority (www.garanteprivacy.it).</p>
+    </div>
+  </div></div>
+</section>
+<section id="p-cookie" class="page" hidden>
+  <div class="band"><div class="wrap legaltext">
+    <div class="it">
+      <h1>Cookie policy</h1>
+      <p class="src">Aggiornata al dicembre 2026</p>
+      <p>Questo sito non utilizza cookie di profilazione né strumenti di analisi statistica o di pubblicità, e non installa cookie di terze parti.</p>
+      <p>Il sito memorizza nel browser soltanto la lingua scelta (italiano o inglese), per mostrarla anche nelle visite successive. Si tratta di uno strumento tecnico, necessario a fornire il servizio richiesto, per il quale non è richiesto il consenso ai sensi dell’art. 122 del d.lgs. n. 196 del 2003 e delle Linee guida del Garante del 10 giugno 2021. Per questo motivo il sito non mostra un banner sui cookie.</p>
+      <p>È possibile cancellare in ogni momento i dati memorizzati, o impedirne la memorizzazione, dalle impostazioni del proprio browser; in tal caso il sito sarà mostrato in italiano.</p>
+      <p>I caratteri tipografici del sito sono forniti dal servizio Google Fonts: per mostrarli, il browser si collega ai server di Google, che ricevono l’indirizzo IP del visitatore.</p>
+      <p>Per ogni altra informazione sul trattamento dei dati si rinvia all’<a href="#privacy">informativa sulla privacy</a>.</p>
+    </div>
+    <div class="en" lang="en">
+      <h1>Cookie policy</h1>
+      <p>This website does not use profiling cookies, analytics or advertising tools, and sets no third-party cookies.</p>
+      <p>The site only stores your language choice (Italian or English) in your browser so that it is shown again on later visits. This is a technical tool needed to provide the service you requested, for which consent is not required under Article 122 of Legislative Decree no. 196/2003 and the Italian Data Protection Authority's guidelines of 10 June 2021. For this reason the site shows no cookie banner.</p>
+      <p>The site’s typefaces are provided by Google Fonts: to display them, your browser connects to Google’s servers, which receive your IP address.</p>
+      <p>You can delete the stored data, or prevent it from being stored, at any time in your browser settings; the site will then be shown in Italian.</p>
+      <p>For further information on data processing, please see our <a href="#privacy">privacy policy</a>.</p>
+    </div>
+  </div></div>
+</section>
+
+</main>
+
+<style>
+footer{background:var(--slate);color:#cfd5da;font-size:14.5px}
+footer .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:28px}
+footer h3{color:var(--slate-ink);font-size:19px}footer a{color:#fff}
+footer .legal{border-top:1px solid #6a6a6a;margin-top:24px;padding-top:16px;font-size:13.5px;grid-column:1/-1}
+@media(max-width:700px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="band"><div class="wrap">
+  <div><h3>Studio Legale Selicato | SLT Studio Legale &amp; Tributario</h3><p><span class="it">Studio Legale Selicato. Consulenza e tutela dei diritti da oltre 60 anni.</span><span class="en" lang="en">Studio Legale Selicato. Advising clients and protecting their rights for over 60 years.</span></p></div>
+  <div><h3>Brindisi</h3><p>Via Barletta, 21 – 72100<br>+39 0831.527962<br>info.br@studiolegaleselicato.it</p></div>
+  <div><h3>Bari</h3><p>Via Melo da Bari, 35 – 70122<br>+39 080.5212873<br>info.ba@studiolegaleselicato.it</p></div>
+  <div class="legal"><a href="#privacy"><span class="it">Informativa privacy</span><span class="en" lang="en">Privacy policy</span></a> · <a href="#cookie">Cookie policy</a> · © <span id="yr"></span> Studio Legale Selicato – SLT Studio Legale &amp; Tributario</div>
+</div></footer>
+
+<script>
+{
+let lang='it';try{if(localStorage.getItem('slt-lang')==='en')lang='en'}catch(e){}
+const vals=[
+ ["Siamo una squadra","Sfruttiamo la competenza, l'energia e la passione che nasce dalla collaborazione. Ci prendiamo cura dei nostri clienti in ogni aspetto, professionale e umano."],
+ ["Siamo leali","Agiamo con integrità e trasparenza, costruendo rapporti duraturi basati sulla fiducia reciproca. Sapervi ascoltare è il nostro punto di forza."],
+ ["Siamo esperti","Abbiamo una consolidata esperienza nelle operazioni straordinarie e offriamo a imprese e imprenditori soluzioni su misura per le sfide strategiche."],
+ ["Siamo parte del territorio","Conosciamo a fondo il territorio e il suo mercato: ogni operazione nasce da uno studio approfondito della vostra realtà aziendale e dei vostri obiettivi."],
+ ["Siamo innovativi","Restiamo aggiornati su tutte le novità normative e industriali: studiare e governare l'innovazione ci permette di affrontare anche le richieste più complesse."]];
+const aree=[
+ [
+  "Diritto tributario",
+  "Assistenza giudiziale e stragiudiziale in materia tributaria, dalla fase dell’accertamento al contenzioso davanti alle Corti di giustizia tributaria e alla Corte di cassazione. Pianificazione fiscale e due diligence per enti pubblici e privati, profili fiscali della contrattualistica di diritto interno, europeo e internazionale, pareri e consulenze tecniche. Supporto alle imprese nella gestione del rischio fiscale e nel dialogo con l’Amministrazione finanziaria."
+ ],
+ [
+  "Diritto societario e procedure concorsuali",
+  "Gestione integrata dei profili giuridici e tributari che l’impresa affronta nel corso della sua vita: costituzione, governance, operazioni straordinarie. Soluzione della crisi d’impresa e gestione dei rapporti con creditori e debitori, anche attraverso gli strumenti del Codice della crisi d’impresa e dell’insolvenza: composizione negoziata, concordato preventivo, accordi e piani di ristrutturazione del debito, liquidazione giudiziale."
+ ],
+ [
+  "Diritto penale",
+  "Assistenza e difesa, nelle indagini e in giudizio, nel diritto penale dell’impresa: reati tributari previsti dal d.lgs. n. 74 del 2000, reati societari e reati previsti dal Codice della crisi d’impresa e dell’insolvenza. Particolare attenzione al coordinamento tra procedimento penale e processo tributario, al sequestro e alla confisca, anche per equivalente, alle cause di non punibilità legate al pagamento del debito tributario e alla responsabilità degli enti ai sensi del d.lgs. n. 231 del 2001."
+ ],
+ [
+  "Diritto di famiglia e processo canonico",
+  "Assistenza negli aspetti personali e patrimoniali del matrimonio, nella tutela dei minori, nei procedimenti di separazione e divorzio e nella modifica delle relative condizioni, con lo studio, ove occorra, dei profili canonici del matrimonio concordatario. L’Avv. Oronza Gioia assiste i clienti davanti ai Tribunali ecclesiastici nei procedimenti di nullità matrimoniale e nella delibazione delle sentenze, proseguendo l’attività avviata nello Studio dal fondatore, l’Avv. Teodoro Selicato."
+ ],
+ [
+  "Diritto civile",
+  "Consulenza e assistenza nei giudizi di merito e di legittimità e nei procedimenti sommari, redazione e revisione di contratti, ricorso agli strumenti alternativi di risoluzione delle controversie. Significativa esperienza nel diritto bancario e societario, nel diritto delle telecomunicazioni, nel diritto di famiglia e delle successioni, nel recupero dei crediti e nel risarcimento dei danni."
+ ],
+ [
+  "Diritto bancario",
+  "Da anni lo Studio assiste istituti di credito di primaria importanza, nazionali e internazionali, sia in giudizio sia nella redazione di pareri: dalle controversie promosse dalla clientela nei confronti delle banche alle attività di recupero dei crediti, davanti ai principali Tribunali e alla Corte di cassazione."
+ ],
+ [
+  "Consulenza aziendale",
+  "Affiancamento delle imprese nelle riorganizzazioni, nelle due diligence e nelle verifiche di regolarità dei processi interni, anche in vista dell’adozione di modelli organizzativi e di controllo. Assistenza nell’accesso a fondi pubblici e privati di finanziamento, nell’acquisizione di garanzie e nella rateazione dei debiti, nonché nei rapporti con banche e assicurazioni."
+ ]
+];
+const settori=[
+ ["TCF, adeguatezza degli assetti, d.lgs. 231/2001","La gestione del rischio fiscale delle imprese costituisce una frontiera del diritto tributario contemporaneo ed un’eccezionale opportunità per prevenire i conflitti con l’Amministrazione finanziaria. Lo Studio promuove ed assiste la transizione delle imprese più lungimiranti verso i modelli più evoluti di monitoraggio e gestione dei rischi sul fronte societario (assetti organizzativi, amministrativi e contabili), fiscale (Tax Control Framework, anche su base volontaria) e della responsabilità amministrativa dell’ente (d.lgs. n. 231 del 2001)."],
+ ["Ristrutturazione del debito","I professionisti dello Studio hanno maturato una notevole e diversificata esperienza nella ristrutturazione dei debiti societari e nel rafforzamento della struttura finanziaria aziendale, nelle fasi di crescita e nel superamento dei momenti di difficoltà. Falcidia dei debiti, rinegoziazione dei prestiti, dilazioni e razionalizzazione delle linee di credito sono solo una parte delle soluzioni che possono accompagnare il consolidamento o il ripensamento del programma imprenditoriale."],
+ ["Passaggio generazionale","Anticipare ed organizzare il passaggio generazionale può risultare fondamentale per assicurare l’armonioso sviluppo dell’impresa, prevenire i conflitti familiari ed evitare situazioni di stallo. Organizzare con congruo anticipo la staffetta generazionale offre un doppio dividendo: chiarisce e rafforza le relazioni negli assetti proprietari e consente una sana pianificazione fiscale, per cogliere ogni opportunità dei nuovi assetti del diritto societario e tributario."]];
+const team=[
+ ["Avv. Prof. Gianluca Selicato","Avvocato tributarista · Bari","Avvocato tributarista patrocinante in Cassazione, Professore di ruolo di diritto tributario nell’Università degli Studi di Bari Aldo Moro, è autore di numerose pubblicazioni sui temi del diritto tributario e fallimentare. Iscritto nell’elenco dei professionisti abilitati alla certificazione del Tax Control Framework. Componente del Consiglio direttivo dell’Associazione italiana dei professori e degli studiosi di diritto tributario (AIPSDT) e del Comitato di gestione dell’Autorità di Sistema Portuale del Mare Adriatico Meridionale. È consulente di enti pubblici e società private ed esperto in gestione e controllo di fondi di investimento pubblici. È iscritto all’Ordine degli Avvocati di Bari.","g.selicato"],
+ ["Avv. Francesco Selicato","Avvocato civilista · Brindisi","Avvocato civilista patrocinante in Cassazione, con esperienze di lavoro anche all’estero. Si occupa di diritto civile, bancario e fallimentare. È consulente di numerose società, gruppi di imprese, Enti pubblici ed ecclesiastici. Svolge incarichi di Curatore fallimentare. È iscritto all’Albo ordinario tenuto dall’Ordine degli Avvocati di Brindisi.","f.selicato"],
+ ["Avv. Matteo Dammicco","Avvocato · Bari","Esperienza ultraventennale nel campo legale, con particolare specializzazione nel diritto commerciale e penale. Formatosi presso uno studio di grande tradizione barese, fino a diventarne Senior Partner, è abilitato al patrocinio presso le Magistrature Superiori dal 2016, anno in cui è stato nominato membro esterno di commissione presso il Consiglio Nazionale Forense per i lavori preparatori del Testo Unico dell’Avvocatura. Assiste le imprese in operazioni di acquisizione, fusione e ristrutturazione, anche in ambito internazionale (in particolare a Londra). Dal 2024 è Referente dell’Organismo di Composizione della Crisi presso l’Ordine degli Avvocati di Bari.","m.dammicco"],
+ ["Avv. Vincenzo Scorcia","Avvocato tributarista · Bari","Avvocato tributarista, esperto in contenzioso tributario, fiscalità d’impresa e delle persone fisiche. È iscritto all’Ordine degli Avvocati di Bari.","v.scorcia"],
+ ["Dott. Angelo Apruzzi","Dottore commercialista · Bari","Iscritto nel Registro dei revisori legali e nell’Albo dei Dottori Commercialisti ed esperti contabili di Bari. Dottore di ricerca in Diritto tributario presso l’Università di Bari, ha conseguito il master in Diritto tributario presso l’Università L. Bocconi di Milano. Docente in numerosi master di specializzazione fiscale e doganale e autore di pubblicazioni, assiste clientela nazionale e internazionale con particolare attenzione alla fiscalità d’impresa e degli intermediari finanziari, delle operazioni straordinarie e degli strumenti finanziari, e ha assistito diversi enti pubblici e società a partecipazione statale.","a.apruzzi"],
+ ["Avv. Oronza Gioia","Avvocato civilista · Brindisi","Avvocato civilista, esperta di diritto familiare. Licenziata in diritto canonico presso la Pontificia Università Lateranense di Roma, presso la quale ha conseguito anche il Dottorato, svolge la propria attività davanti ai Tribunali civili ed ecclesiastici, offrendo patrocinio nei procedimenti di nullità matrimoniale. È consulente di Enti pubblici ed ecclesiastici. È iscritta all’Albo ordinario tenuto dall’Ordine degli Avvocati di Brindisi.","o.gioia"],
+ ["Avv. Elissa Selicato","Avvocato civilista · Brindisi","Avvocato civilista, ha maturato una rilevante esperienza nel settore del recupero crediti e del risarcimento danni. È iscritta all’Albo ordinario tenuto dall’Ordine degli Avvocati di Brindisi e all’elenco dei difensori abilitati al gratuito patrocinio.","e.selicato"]];
+const news=[
+ ["Nov. 2026","Convegno","I trust commerciali ai fini delle imposte sui redditi","Al XI Congresso nazionale dell’Associazione “Il Trust in Italia”, ospitato a Bari, il Prof. Avv. Gianluca Selicato ha tenuto la relazione sui trust commerciali nella sessione di diritto tributario presieduta dal Prof. Franco Paparella.","https://eventi.il-trust-in-italia.it/it/corsi/titolo/34","il-trust-in-italia.it"],
+ ["Ott. 2026","Convegno","A Bari il Congresso nazionale dei professori di diritto tributario","L’Università di Bari ha ospitato nuovamente il Congresso nazionale dell’AIPSDT, dedicato quest’anno alla legalità alla prova della frammentazione delle fonti, nelle Aule Aldo Moro e Magna Aldo Cossu. Il Prof. Avv. Gianluca Selicato ne ha curato l’organizzazione locale insieme al suo gruppo di ricerca.","",""],
+ ["Ott. 2026","Incarichi","Confermato nel Consiglio direttivo dell’AIPSDT","Dopo l’assemblea svoltasi a Bari, il Prof. Avv. Gianluca Selicato è stato confermato nel Consiglio direttivo dell’Associazione italiana dei professori e degli studiosi di diritto tributario, presieduta dal Prof. Maurizio Logozzo.","",""],
+ ["Ott. 2026","Convegno","Società di persone e prospettive di riforma","A Lecce, al convegno promosso dalla Fondazione Italiana del Notariato, un confronto sul ruolo delle società di persone nell’economia e nei passaggi generazionali, con un intervento del Prof. Avv. Gianluca Selicato.","",""],
+ ["2026","Pubblicazione","In pubblicazione il volume sul Tax Control Framework","È in corso di pubblicazione il volume collettaneo “Il Tax Control Framework” (Il Sole 24 Ore), nel quale il Prof. Avv. Gianluca Selicato firma il capitolo 3, “Tax risk management e sostenibilità aziendale”.","",""],
+ ["Mag. 2026","Convegno","Corte EDU e ordinamento tributario, a Bolzano","Alla Libera Università di Bolzano, il convegno sull’impatto delle recenti pronunce della Corte EDU nell’ordinamento tributario e sulla circolazione delle prove tra procedimento penale e tributario. Il Prof. Avv. Gianluca Selicato ha moderato la sessione sulle verifiche fiscali.","https://www.unibz.it/assets/Events/Pdf/cc-tax/2026-05-08_Limpatto-pronunce-corte-europea_Digitale.pdf","unibz.it"],
+ ["Mar. 2026","Pubblicazione","Il rifiuto di esibire i documenti nelle verifiche fiscali","Su Rassegna Tributaria – Attualità (Il Sole 24 Ore) un saggio del Prof. Avv. Gianluca Selicato sull’inutilizzabilità dei documenti di cui si sia rifiutata l’esibizione, ai sensi dell’art. 52, comma 5, del d.P.R. n. 633 del 1972.","",""],
+ ["Feb. 2026","Università","Seminario dottorale sull’interpretazione della norma tributaria","All’Università di Ferrara, nell’ambito dei seminari dottorali AIPSDT, il Prof. Avv. Gianluca Selicato è intervenuto nella giornata dedicata all’interpretazione della norma tributaria.","",""],
+ ["Gen. 2026","Università","La funzione del tributo, tra solidarietà e sussidiarietà","Dopo Catania, la Rete AIPSDT dei dottorati di ricerca in diritto tributario si è riunita a Bari, nella biblioteca dell’Ateneo, per un confronto tra giovani studiosi sulla funzione contemporanea del tributo.","",""],
+ ["Dic. 2025","Pubblicazione","Gravi violazioni fiscali ed esclusione dalle gare pubbliche","Su Tax News, supplemento alla Rivista trimestrale di diritto tributario, il Prof. Avv. Gianluca Selicato esamina l’esclusione automatica dalle gare per gravi violazioni fiscali alla luce della giurisprudenza costituzionale e del principio di proporzionalità.","https://www.taxnews.it","taxnews.it"],
+ ["Nov. 2025","Convegno","Fiscalità, agroalimentare e sostenibilità","Intervento del Prof. Avv. Gianluca Selicato, autore del volume “Fiscalità e sostenibilità ambientale nella transizione ecologica delle attività economiche”, all’incontro OnFoods – SUSEET dell’Università di Bari sugli indicatori di circolarità del comparto agroalimentare.","https://www.uniba.it/it/eventi-alluniversita/anno-2025/indicatori-di-circolarita-del-comparto-agroalimentare-e-gestione-sostenibile-del-territorio","uniba.it"],
+ ["2025","Professione","Tra i primi certificatori del Tax Control Framework","Il Prof. Avv. Gianluca Selicato è stato inserito nel primo elenco dei professionisti abilitati a certificare i Tax Control Framework delle imprese che hanno chiesto di aderire all’adempimento collaborativo, approvato dal Consiglio Nazionale Forense insieme al Consiglio Nazionale dei Commercialisti.","https://www.consiglionazionaleforense.it/web/cnf-news/-/24697-372","consiglionazionaleforense.it"]];
+
+const slidesEn=[
+ ["Teamwork","We harness the expertise, energy and passion that come from collaboration. Working together creates a more stimulating and productive environment and leads to the best results. We are more than lawyers: we take care of our clients in every respect, both professional and personal."],
+ ["Loyalty","Clear, effective communication is the best basis for any relationship. We always act with integrity and transparency towards you, building lasting relationships based on mutual trust."],
+ ["Expertise","The success of any transaction depends on high-quality professional work. We have solid experience in extraordinary transactions and offer businesses and entrepreneurs tailored solutions."],
+ ["Rooted in the region","We know the region and its market in depth. That is why we know how to be close to you: we stand by your side because we are part of your world."],
+ ["Innovation","We work in a constantly evolving field. We keep up with every regulatory and industry development: studying and mastering innovation lets us handle even the most complex requests."]];
+const areeEn=[
+ [
+  "Tax law",
+  "Judicial and out-of-court assistance in tax matters, from the audit and assessment stage to litigation before the tax courts and the Court of Cassation. Tax planning and due diligence for public and private entities, tax aspects of domestic, EU and international contracts, opinions and technical advice. Support for businesses in managing tax risk and in their dealings with the tax authorities."
+ ],
+ [
+  "Corporate law and insolvency proceedings",
+  "Integrated handling of the legal and tax issues a business faces throughout its life: incorporation, governance, extraordinary transactions. Resolution of business crises and management of relations with creditors and debtors, including through the tools of the Business Crisis and Insolvency Code: negotiated settlement, composition with creditors, debt restructuring agreements and plans, judicial liquidation."
+ ],
+ [
+  "Criminal law",
+  "Assistance and defence, during investigations and at trial, in corporate criminal law: tax offences under Legislative Decree no. 74/2000, corporate offences and offences under the Business Crisis and Insolvency Code. Particular attention is paid to the coordination between criminal and tax proceedings, to seizure and confiscation, including by equivalent, to grounds for non-punishability linked to payment of the tax debt, and to corporate liability under Legislative Decree no. 231/2001."
+ ],
+ [
+  "Family law and canon law proceedings",
+  "Assistance on the personal and financial aspects of marriage, the protection of children, separation and divorce proceedings and changes to their terms, with study, where needed, of the canon law aspects of concordat marriages. Avv. Oronza Gioia represents clients before the ecclesiastical courts in marriage nullity proceedings and in the recognition of their judgments, continuing the work begun in the firm by its founder, Avv. Teodoro Selicato."
+ ],
+ [
+  "Civil law",
+  "Advice and assistance in proceedings on the merits, before the Supreme Court and in summary proceedings, drafting and review of contracts, and alternative dispute resolution. Significant experience in banking and corporate law, telecommunications law, family law and succession, debt recovery and damages claims."
+ ],
+ [
+  "Banking law",
+  "For years the firm has assisted leading Italian and international banks, both in court and in drafting opinions: from disputes brought by customers against banks to debt recovery, before the main courts and the Court of Cassation."
+ ],
+ [
+  "Business advisory",
+  "Support for businesses in reorganisations, due diligence and checks on the regularity of internal processes, including with a view to adopting organisational and control models. Assistance in accessing public and private funding, obtaining guarantees and rescheduling debts, and in relations with banks and insurers."
+ ]
+];
+const settoriEn=[
+ ["TCF, adequate organisational structures, Legislative Decree 231/2001","Managing the tax risk of businesses is a frontier of contemporary tax law and an exceptional opportunity to prevent disputes with the tax authorities. The firm promotes and supports the transition of forward-looking businesses towards the most advanced models for monitoring and managing risk in corporate matters (organisational, administrative and accounting structures), tax matters (Tax Control Framework, including on a voluntary basis) and the administrative liability of entities (Legislative Decree no. 231/2001)."],
+ ["Debt restructuring","The firm’s professionals have gained considerable and diverse experience in restructuring corporate debt and strengthening companies’ financial structure, both in growth phases and in overcoming difficult times. Debt reduction, loan renegotiation, deferrals and rationalisation of credit lines are just some of the solutions that can accompany the consolidation or rethinking of a business plan."],
+ ["Generational transition","Anticipating and organising generational transition can be essential to ensure the harmonious development of the business, prevent family conflicts and avoid deadlock. Planning the handover well in advance offers a double benefit: it clarifies and strengthens relations within the ownership structure and allows sound tax planning, seizing every opportunity offered by the new corporate and tax rules."]];
+const teamEn={
+ 'g.selicato':["Tax lawyer · Bari","Tax lawyer admitted to practise before the Supreme Court, tenured Professor of Tax Law at the University of Bari Aldo Moro and author of numerous publications on tax and insolvency law. Listed among the professionals qualified to certify Tax Control Frameworks. Member of the Board of the Italian Association of Tax Law Professors and Scholars (AIPSDT) and of the Management Committee of the Southern Adriatic Sea Port System Authority. He advises public bodies and private companies and is an expert in the management and control of public investment funds. Member of the Bari Bar."],
+ 'f.selicato':["Civil lawyer · Brindisi","Civil lawyer admitted to practise before the Supreme Court, with work experience abroad. He practises civil, banking and insolvency law, advises numerous companies, groups, public bodies and ecclesiastical entities, and acts as bankruptcy trustee. Member of the Brindisi Bar."],
+ 'm.dammicco':["Lawyer · Bari","Over twenty years of legal experience, specialising in commercial and criminal law. Trained at a long-established Bari firm, where he became Senior Partner, he has been admitted to the higher courts since 2016, the year he was appointed external committee member at the National Bar Council for the preparatory work on the Consolidated Act on the Legal Profession. He assists businesses in acquisitions, mergers and restructurings, including internationally (particularly in London). Since 2024 he has headed the Crisis Settlement Body at the Bari Bar."],
+ 'v.scorcia':["Tax lawyer · Bari","Tax lawyer, expert in tax litigation and in the taxation of businesses and individuals. Member of the Bari Bar."],
+ 'a.apruzzi':["Chartered accountant · Bari","Registered statutory auditor and member of the Bari Order of Chartered Accountants. He holds a PhD in Tax Law from the University of Bari and a master’s in Tax Law from Bocconi University, Milan. He teaches in many specialist tax and customs master’s programmes and has published widely. He assists Italian and international clients, focusing on the taxation of businesses and financial intermediaries, extraordinary transactions and financial instruments, and has assisted several public bodies and state-owned companies."],
+ 'o.gioia':["Civil lawyer · Brindisi","Civil lawyer specialising in family law. Licentiate in Canon Law from the Pontifical Lateran University in Rome, where she also obtained her doctorate, she practises before civil and ecclesiastical courts, representing clients in marriage nullity proceedings. She advises public bodies and ecclesiastical entities. Member of the Brindisi Bar."],
+ 'e.selicato':["Civil lawyer · Brindisi","Civil lawyer with significant experience in debt recovery and damages claims. Member of the Brindisi Bar and listed among the lawyers admitted to legal aid."]};
+
+const esc=s=>s;/* testi statici scritti qui: nessun dato esterno */
+const slides=[["petruzzelli.jpg","Siamo una squadra","Sfruttiamo la competenza, l'energia e la passione che nasce dalla collaborazione. Lavorare insieme permette di creare un ambiente di lavoro più stimolante e produttivo dei risultati migliori. Siamo più che semplici avvocati: ci prendiamo cura dei nostri clienti in ogni aspetto, sia dal punto di vista professionale che umano."],
+ ["toga.jpg","Siamo leali","Una comunicazione efficace e chiara è la base migliore per consolidare qualunque relazione. Agiamo sempre con integrità e trasparenza nei vostri confronti, costruendo rapporti duraturi basati sulla fiducia reciproca."],
+ ["toro.jpg","Siamo esperti","Il successo di ogni operazione dipende sostanzialmente da un intervento professionale di qualità. Abbiamo una consolidata esperienza nelle operazioni straordinarie e offriamo alle imprese ed agli imprenditori soluzioni su misura."],
+ ["brindisi.jpg","Siamo parte del territorio","Conosciamo a fondo il territorio e il suo mercato. Per questo sappiamo come esservi vicini: siamo al vostro fianco perché siamo parte integrante del vostro campo d’azione."],
+ ["scrivania.jpg","Siamo innovativi","Lavoriamo in un settore in continua evoluzione. Restiamo aggiornati su tutte le novità normative ed industriali: studiare e governare l’innovazione ci permette di affrontare al meglio anche le richieste più complesse."]];
+const tr=document.getElementById('track');
+const rSlides=()=>{const S=lang==='en'?slides.map((s,i)=>[s[0],...slidesEn[i]]):slides;tr.innerHTML=S.map(([f,t,p],i)=>`<div class="slide" role="group" aria-label="${i+1} ${lang==='en'?'of':'di'} ${S.length}"><img src="img/${f}" alt="" ${i?'loading="lazy"':''}><div class="cap"><small>SLT | Studio Legale Selicato</small><h2>${t}</h2><p>${p}</p></div></div>`).join('')};
+const go=d=>{const w=tr.clientWidth,i=Math.round(tr.scrollLeft/w),n=(i+d+slides.length)%slides.length;tr.scrollTo({left:n*w,behavior:'smooth'})};
+document.getElementById('prev').addEventListener('click',()=>go(-1));document.getElementById('next').addEventListener('click',()=>go(1));
+tr.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
+
+const renderLang=()=>{
+document.documentElement.lang=lang;
+const A=lang==='en'?areeEn:aree,St=lang==='en'?settoriEn:settori;
+document.getElementById('aree').innerHTML=A.map(([t,p])=>`<article class="card"><h3>${t}</h3><p>${p}</p></article>`).join('');
+document.getElementById('settori').innerHTML=St.map(([t,p])=>`<article class="card"><h3>${t}</h3><p>${p}</p></article>`).join('');
+const ph={'g.selicato':'gianluca-selicato','f.selicato':'francesco-selicato','m.dammicco':'matteo-dammicco','v.scorcia':'vincenzo-scorcia','a.apruzzi':'angelo-apruzzi','o.gioia':'oronza-gioia','e.selicato':'elissa-selicato'};
+const ord=['f.selicato','g.selicato','m.dammicco','v.scorcia','a.apruzzi','o.gioia','e.selicato'];team.sort((a,b)=>ord.indexOf(a[3])-ord.indexOf(b[3]));
+const T=team.map(([n,r,p,m])=>lang==='en'&&teamEn[m]?[n,teamEn[m][0],teamEn[m][1],m]:[n,r,p,m]);
+document.getElementById('team').innerHTML=T.map(([n,r,p,m])=>`<article class="card person"><figure class="pf"><img src="img/${ph[m]}.jpg" alt="${n}" width="380" height="400" loading="lazy"></figure><h3>${n}</h3><div class="role">${r}</div><p>${p}</p><div class="mail"><a href="mailto:${m}@studiolegaleselicato.it">${m}@studiolegaleselicato.it</a></div></article>`).join('');
+rSlides();
+};
+const nItem=([d,tag,t,p,u,h])=>`<article class="item"><time>${d}</time><div><span class="tag">${tag}</span><h3 style="margin-top:.4em">${t}</h3><p>${p}</p>${u?`<div class="src"><span class="it">Fonte:</span><span class="en" lang="en">Source:</span> <a href="${u}" target="_blank" rel="noopener">${h}</a></div>`:''}</div></article>`;
+/*RASSEGNA-START*/
+const rassegna=[
+ [
+  "3 dic. 2026",
+  "Tributario",
+  "Codice tributario: approvato lo schema in esame preliminare",
+  "Il Consiglio dei ministri ha approvato in esame preliminare lo schema di decreto legislativo che adotta il Codice tributario, in attuazione dell’art. 21, comma 2, della l. n. 111 del 2023. Il Codice raccoglie la disciplina generale comune ai tributi (statuto del contribuente, accertamento, riscossione, sanzioni e contenzioso), mentre la disciplina dei singoli tributi resta affidata ai testi unici. Il testo passa ora all’esame parlamentare.",
+  "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-201/33238",
+  "governo.it"
+ ],
+ [
+  "3 dic. 2026",
+  "Tributario",
+  "Testi unici: approvato in via definitiva il decreto correttivo",
+  "Nella stessa seduta il Consiglio dei ministri ha approvato in esame definitivo il decreto legislativo recante interventi di coordinamento e correttivi delle disposizioni emanate in attuazione della delega fiscale, che interviene tra l’altro sui testi unici in materia di sanzioni, giustizia tributaria, versamenti e riscossione.",
+  "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-201/33238",
+  "governo.it"
+ ],
+ [
+  "3 dic. 2026",
+  "Processo tributario",
+  "Mancata riassunzione dopo il rinvio: estinzione, salvo il giudicato interno",
+  "La Sezione tributaria della Cassazione (n. 30873/2026) ha ribadito che l’omessa o tardiva riassunzione del giudizio dopo la cassazione con rinvio ne determina l’estinzione, rilevabile d’ufficio ai sensi degli artt. 45 e 63 del d.lgs. n. 546 del 1992, con definitività dell’atto impositivo. Restano però salvi i capi della sentenza di merito non impugnati, sui quali si è formato il giudicato interno.",
+  "",
+  ""
+ ],
+ [
+  "26 nov. 2026",
+  "Sanzioni",
+  "Proporzionalità delle sanzioni tributarie e poteri del giudice",
+  "Con l’ordinanza n. 30177/2026, in materia di sanzioni TARI irrogate nella misura del 200%, la Cassazione ha ricostruito il principio di proporzionalità sul piano unionale, costituzionale e normativo, richiamando Corte cost. n. 46 del 2023 e le modifiche agli artt. 3 e 7 del d.lgs. n. 472 del 1997 introdotte dal d.lgs. n. 87 del 2024. Ne risulta confermato il potere del giudice tributario di ricondurre la sanzione a una misura ragionevole.",
+  "",
+  ""
+ ]
+];
+/*RASSEGNA-END*/
+const tcol={'Tributario':'var(--red)','Processo tributario':'#4f7a8c','Sanzioni':'#a2493a','Societario':'#4c7a5a',"Crisi d'impresa":'#7a5a95'};
+const rTag=t=>`<span class="tg" style="--c:${tcol[t]||'var(--mute)'}">${t}</span>`;
+const rSrc=(u,h)=>u?`<div class="rsrc"><span class="it">Fonte:</span><span class="en" lang="en">Source:</span> <a href="${u}" target="_blank" rel="noopener">${h} ↗</a></div>`:'';
+const rDate=d=>{const m=String(d).match(/^(\d{1,2})\s+(.+)$/);return m?[m[1],m[2]]:['',String(d)]};
+let rFil='Tutte';
+const rBox=document.getElementById('rassegna-all'),rChips=document.getElementById('rs-chips');
+const rLabs=['Tutte',...new Set(rassegna.map(r=>r[1]))];
+rChips.innerHTML=rassegna.length>1?rLabs.map(l=>`<button type="button" class="chip" data-f="${l}">${l==='Tutte'?'<span class="it">Tutte</span><span class="en" lang="en">All</span>':l}<span class="n">${l==='Tutte'?rassegna.length:rassegna.filter(r=>r[1]===l).length}</span></button>`).join(''):'';
+const rRender=()=>{
+  if(!rassegna.length){rBox.innerHTML='<p class="src">La prima rassegna sarà pubblicata con il prossimo aggiornamento settimanale.</p>';document.getElementById('rs-n').textContent='';return}
+  const L=rassegna.filter(r=>rFil==='Tutte'||r[1]===rFil);
+  const [a,...rest]=L;const [dd,mm]=rDate(a[0]);
+  rBox.innerHTML=`<article class="lead"><div class="dt"><div class="day${dd?'':' sm'}">${dd||mm}</div>${dd?`<div class="mon">${mm}</div>`:''}</div><div><div class="kick">${rTag(a[1])}</div><h2>${a[2]}</h2><p>${a[3]}</p>${rSrc(a[4],a[5])}</div></article>`+(rest.length?`<div class="rs-grid">${rest.map(([d,t,ti,p,u,h])=>`<article class="rcard"><div class="top"><time>${d}</time>${rTag(t)}</div><h3>${ti}</h3><p>${p}</p>${rSrc(u,h)}</article>`).join('')}</div>`:'');
+  document.getElementById('rs-n').textContent=lang==='en'?(L.length===1?'1 update':`${L.length} updates`):(L.length===1?'1 novità':`${L.length} novità`);
+  for(const b of rChips.querySelectorAll('.chip'))b.setAttribute('aria-pressed',String(b.dataset.f===rFil));
+};
+rChips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;rFil=b.dataset.f;rRender()});
+rRender();
+document.getElementById('news-all').innerHTML=news.map(nItem).join('');
+document.getElementById('news-home').innerHTML=news.slice(0,2).map(nItem).join('');
+document.getElementById('rass-home').innerHTML=rassegna.length?rassegna.slice(0,2).map(nItem).join(''):'<p class="src"><span class="it">La prima rassegna sarà pubblicata a breve.</span><span class="en" lang="en">Our first legal update will be published soon.</span></p>';
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+const lb=document.querySelectorAll('.lang button');
+const setLang=l=>{lang=l;try{localStorage.setItem('slt-lang',l)}catch(e){};renderLang();rRender();for(const b of lb)b.setAttribute('aria-pressed',String(b.dataset.l===lang))};
+for(const b of lb)b.addEventListener('click',()=>setLang(b.dataset.l));
+setLang(lang);
+const pages=['home','filosofia','storia','aree','settori','team','news','rassegna','contatti','privacy','cookie'];
+const show=()=>{const h=location.hash.slice(1);const p=pages.includes(h)?h:'home';
+  for(const id of pages){document.getElementById('p-'+id).hidden=id!==p}
+  for(const a of document.querySelectorAll('#nav a')){a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+p)}
+  window.scrollTo(0,0)};
+window.addEventListener('hashchange',show);show();
+
+document.getElementById('form').addEventListener('submit',e=>{e.preventDefault();const n=document.getElementById('f-n').value.trim(),m=document.getElementById('f-e').value.trim(),t=document.getElementById('f-m').value.trim();const s=(lang==='en'?'Request from the website – ':'Richiesta dal sito – ')+n;const b=t+'\n\n'+n+'\n'+m;location.href='mailto:info.ba@studiolegaleselicato.it?subject='+encodeURIComponent(s)+'&body='+encodeURIComponent(b)});
+}
+</script>
+</body>
+</html>
+<style id="tema-blu-notte">
+/* Tema scelto: blu notte, menu in oro */
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark;--bg:#0f1a2b;--soft:#16243a;--ink:#ece8e1;--mute:#aab3c0;--line:#263650;--red:#d6b45a;--slate:#0a1322;--hl:#6b5f00}
+body{background:var(--bg);color:var(--ink)}
+.btn{background:var(--red);color:#111}
+nav a{color:var(--red)}
+.chip[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#111}
+.chip[aria-pressed=true] .n{color:#3a3220}
+</style>
