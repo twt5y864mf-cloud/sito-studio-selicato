@@ -15,6 +15,8 @@ Immagini disponibili:
 - `bilancia` – sanzioni, principi generali, proporzionalità
 - `corte-ue` – Corte di giustizia UE, diritto europeo
 - `salvagente` – crisi d’impresa, sovraindebitamento, esdebitazione
+- `registro` – contabilità, bilancio, correzione di errori contabili
+- `grafico` – investimenti, partecipazioni, plusvalenze, start-up
 
 Per un tema nuovo si disegna un nuovo SVG nello stesso stile: riquadro 96×96, solo linee,
 colore oro `#d6b45a`, spessore 2,5, estremità arrotondate, nessun riempimento.
